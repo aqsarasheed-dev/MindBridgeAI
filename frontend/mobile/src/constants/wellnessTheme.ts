@@ -1,0 +1,17 @@
+export const W = {
+  background: '#EEEBE4',
+  card: '#FAF9F6',
+  primary: '#B2ADE2',
+  primaryDark: '#655B96',
+  primaryLight: '#E4DFF3',
+  text: '#050505',
+  muted: '#4E545A',
+  border: '#D8D4CC',
+  green: '#E4E6D8',
+  blue: '#DCEBF1',
+  peach: '#F4DFD0',
+  beige: '#E5DFCF',
+  warning: '#F7EAD3',
+  danger: '#B42318',
+  success: '#26734D',
+} as const;
