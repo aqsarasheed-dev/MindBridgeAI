@@ -43,15 +43,15 @@ MindBridge AI is a mental wellness mobile prototype developed during a mobile ap
 
 | Splash | Login | Sign Up |
 | :---: | :---: | :---: |
-| <img src="screenshots/splash.png" width="220" alt="Splash screen"> | <img src="screenshots/login.png" width="220" alt="Login screen"> | <img src="screenshots/signup.png" width="220" alt="Registration screen"> |
+| <img src="screenshots/splash screen.png" width="220" alt="Splash screen"> | <img src="screenshots/login screen.png" width="220" alt="Login screen"> | <img src="screenshots/signup screen.png" width="220" alt="Registration screen"> |
 
 | Home | Mood Tracker | Journal |
 | :---: | :---: | :---: |
-| <img src="screenshots/home.png" width="220" alt="Home dashboard"> | <img src="screenshots/mood.png" width="220" alt="Mood tracker"> | <img src="screenshots/journal.png" width="220" alt="Personal journal"> |
+| <img src="screenshots/home screen.png" width="220" alt="Home dashboard"> | <img src="screenshots/mood tracker screen.png" width="220" alt="Mood tracker"> | <img src="screenshots/journal screen.png" width="220" alt="Personal journal"> |
 
 | Breathing | AI Chat | Find Support |
 | :---: | :---: | :---: |
-| <img src="screenshots/breathing.png" width="220" alt="Breathing exercise"> | <img src="screenshots/chat.png" width="220" alt="AI companion"> | <img src="screenshots/therapist.png" width="220" alt="Professional directory"> |
+| <img src="screenshots/breathing exercise screen.png" width="220" alt="Breathing exercise"> | <img src="screenshots/ ai chat screen.png" width="220" alt="AI companion"> | <img src="screenshots/therapist screen.png" width="220" alt="Professional directory"> |
 
 </div>
 
