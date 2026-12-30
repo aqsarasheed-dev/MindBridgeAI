@@ -47,11 +47,11 @@ MindBridge AI is a mental wellness mobile prototype developed during a mobile ap
 
 | Home | Mood Tracker | Journal |
 | :---: | :---: | :---: |
-| <img src="screenshots/home screen.png" width="220" alt="Home dashboard"> | <img src="screenshots/mood tracker screen.png" width="220" alt="Mood tracker"> | <img src="screenshots/journal screen.png" width="220" alt="Personal journal"> |
+| <img src="screenshots/home screen.jpg" width="220" alt="Home dashboard"> | <img src="screenshots/mood tracker screen.jpg" width="220" alt="Mood tracker"> | <img src="screenshots/journal screen.jpg" width="220" alt="Personal journal"> |
 
 | Breathing | AI Chat | Find Support |
 | :---: | :---: | :---: |
-| <img src="screenshots/breathing exercise screen.png" width="220" alt="Breathing exercise"> | <img src="screenshots/ ai chat screen.png" width="220" alt="AI companion"> | <img src="screenshots/therapist screen.png" width="220" alt="Professional directory"> |
+| <img src="screenshots/breathing exercise screen.jpg" width="220" alt="Breathing exercise"> | <img src="screenshots/ ai chat screen.png" width="220" alt="AI companion"> | <img src="screenshots/therapist screen.jpg" width="220" alt="Professional directory"> |
 
 </div>
 
