@@ -51,7 +51,7 @@ MindBridge AI is a mental wellness mobile prototype developed during a mobile ap
 
 | Breathing | AI Chat | Find Support |
 | :---: | :---: | :---: |
-| <img src="screenshots/breathing exercise screen.jpg" width="220" alt="Breathing exercise"> | <img src="screenshots/ ai chat screen.png" width="220" alt="AI companion"> | <img src="screenshots/therapist screen.jpg" width="220" alt="Professional directory"> |
+| <img src="screenshots/breathing exercise screen.jpg" width="220" alt="Breathing exercise"> | <img src="screenshots/aichatscreen.png" width="220" alt="AI companion"> | <img src="screenshots/therapist screen.jpg" width="220" alt="Professional directory"> |
 
 </div>
 
